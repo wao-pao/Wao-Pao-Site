@@ -1,0 +1,83 @@
+# Sources, provenance and open questions
+
+**Compiled:** 20 December 2026.
+
+## Sources reviewed
+
+### Conversation sources
+
+1. **Wao Pao website/domain discussion — 19 December 2026**
+   - User asked for a free, simple static/single-page website and how to control online ordering.
+   - User clarified that Wao Pao now serves full meals and that signage spells the name “Wao Pao”.
+   - Domain names and low-cost hosting were explored.
+2. **Wao Pao website build/project discussion — 20 December 2026**
+   - User preferred free GitHub Pages, starting small, and a repository in their own account.
+   - User requested a dedicated menu page, placeholders for missing business information, the official Instagram link, a photo wall, Good Samaritan board and community evening dinner.
+   - User requested preservation of the existing aesthetic and no clutter.
+3. **Menu extraction and redesign discussion — 20 December 2026**
+   - Existing menu extracted from eight supplied page photographs.
+   - User asked to remove “A RESTAURANT FOR FAMILY AND GEN Z” and expand the founders' story around food, community, perseverance and doing the right thing.
+   - Redesign discussion recorded removal of duplicate Cheese Wada Pao, terminology/spelling clean-up, “Momos” heading, soup offer with selected snacks and an editable periodic Special Offers area.
+   - Revised eight-page A4 PDF and editable Word source were reported prepared; Canva import did not preserve pagination.
+4. **Community engagement discussion — 20 December 2026**
+   - User questioned the 10% discount for self-reported good deeds and asked for other ways to engage people.
+   - The strategy developed a community wall, photo project, Good Samaritan Board, monthly recognition, Pay It Forward, Community Table, weekly prompts, local talent and neighbourhood activities.
+
+### Uploaded project source files
+
+- `Community Engagement Strategy.txt` — detailed strategy and initiative ideas.
+- `Menu Design Direction.txt` — record of the revised eight-page menu deliverables and revised founders' story.
+- `Extract Menu Text.txt` — complete extracted menu transcription, categories, item names, prices and source caveats.
+- `website-repo.txt` — identifies the target repository as https://github.com/yadav-prakhar/Wao-Pao-Site.
+
+### Repository documentation inspected
+
+- `AGENTS.md`
+- `README.md`
+- `docs/DESIGN.md`
+- `docs/CONTENT_GUIDE.md`
+- `docs/OPERATIONS.md`
+- `docs/ROADMAP.md`
+
+These repository documents already encode the implementation rules, content safeguards and product scope. The memory notes explain the originating conversations and preserve source-level details, including historical menu data.
+
+## Open questions requiring owner confirmation
+
+### Business details
+- Exact public address.
+- Public phone / WhatsApp number.
+- Opening days and hours.
+- Whether table bookings or group enquiries should be supported.
+- Actual custom domain, registrar and purchase status.
+
+### Menu
+- Confirm all item names, spellings, prices and availability.
+- Confirm the intended Wada Pao spelling and naming consistency.
+- Confirm the intended spellings of Macroni, Partha, Lemontae(s), Fruit Bear and Paneer Labadar.
+- Confirm full/half portion pricing and piece counts.
+- Confirm which items qualify for complimentary soup and the exact offer wording.
+- Confirm whether the Thai menu is still offered and provide actual dishes if so.
+- Confirm whether Hot Chocolate belongs in both drinks and desserts.
+- Confirm whether the source's duplicate Cheese Wada Pao line was accidental (the redesign conversation recorded removing it).
+
+### Community
+- Which initiatives have actually launched, if any.
+- Who will moderate notes and submissions.
+- What permission wording/process will be used for photos and stories.
+- Whether the first community evening has a date, capacity, price or booking method.
+- Whether Pay It Forward is operationally feasible and who owns accounting/staff handling.
+- Whether the restaurant wants a QR-linked form; no public upload workflow is currently approved.
+
+### Website and ordering
+- Verify GitHub Pages deployment status before calling the site live.
+- Decide if/when to buy a domain.
+- Decide whether ordering is in scope. WhatsApp prefilled ordering was discussed but not confirmed.
+- If ordering is approved, confirm pickup/delivery scope, hours, cut-off, slot capacity, order confirmation, payment and who handles incoming requests.
+
+## Confidence labels for future edits
+
+- **Confirmed by user/source:** use as factual project context.
+- **Conversation decision:** preserve as current direction unless superseded.
+- **Proposal/idea:** do not present as active or committed.
+- **Unconfirmed:** retain placeholder or ask the restaurant.
+- **Historical transcription:** preserve as source record; reconfirm before publishing current menu claims.
