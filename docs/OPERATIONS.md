@@ -12,13 +12,13 @@
 
 | File | Purpose |
 |---|---|
-| `index.html` | Homepage, story, featured menu, community introduction, visit/contact details |
+| `index.html` | Homepage, story, featured menu, community introduction, visit details |
 | `menu.html` | Full menu and category filters |
 | `community.html` | Photo wall introduction, Good Samaritan Board and Community Table |
 | `photo-wall.html` | Community photo wall landing page and consent guidance |
 | `styles.css` | Shared site styles and design tokens |
 | `inner.css` | Supporting styles for interior pages |
-| `script.js` | Menu rendering/filtering and shared navigation interactions |
+| `script.js` | Menu filtering and shared navigation interactions |
 | `assets/favicon.svg` | Site favicon |
 
 ## 3. Local preview
@@ -74,7 +74,7 @@ Before a menu update:
 2. Confirm item names, prices, portions and availability.
 3. Confirm whether any dishes are seasonal or time-specific.
 4. Confirm dietary and allergen information explicitly; never infer it.
-5. Update both the full menu (`menu.html` data rendered by `script.js`) and homepage featured menu if relevant.
+5. Update the static menu markup in `menu.html` and, if relevant, the featured menu cards in `index.html`. (`script.js` only filters the existing markup; it does not store menu data.)
 6. Check category filters, item counts, price formatting and mobile layout.
 7. Record unresolved questions in the change summary.
 

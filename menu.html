@@ -6,22 +6,131 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="inner.css"></head>
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="inner.css"></head>
 <body><div class="announcement"><span class="spark">✳</span> A little kindness goes a long way. <span class="announcement-tail">There's always room at our table.</span></div>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">W</span><span class="brand-name">wao<span>pao</span><small>GOOD FOOD · GOOD PEOPLE</small></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
 <nav class="nav" aria-label="Main navigation"><a href="index.html#story">Our story</a><a class="current" href="menu.html">The menu</a><a href="community.html">Our people</a><a href="index.html#visit">Find us</a><a class="nav-cta" href="menu.html">Explore menu <span>↗</span></a></nav></header>
 <main><section class="inner-hero"><div class="section-kicker">THE WAO PAO MENU</div><h1>Come for the food.<br><em>Stay for the feeling.</em></h1><p>Something for the snackers, the sharers, the chai people and the proper-meal people.</p><div class="inner-hero-meta"><span>MADE WITH CARE</span><b>✳</b><span>PRICED FOR EVERYDAY JOY</span></div></section>
 <section class="menu-page section-pad"><div class="menu-page-intro"><div><div class="section-kicker">FIND YOUR CRAVING</div><h2>What's your<br><em>kind of hungry?</em></h2></div><p>Browse the menu by mood. All prices are in Indian Rupees. Please check with the team for today's availability.</p></div>
-<div class="menu-tabs menu-tabs-wrap" role="tablist" aria-label="Filter menu">
-<button class="menu-tab active" data-category="all" role="tab" aria-selected="true">Everything</button>
-<button class="menu-tab" data-category="breakfast" role="tab" aria-selected="false">Breakfast & chai</button>
-<button class="menu-tab" data-category="street" role="tab" aria-selected="false">Street eats & snacks</button>
-<button class="menu-tab" data-category="momos" role="tab" aria-selected="false">Momos</button>
-<button class="menu-tab" data-category="mains" role="tab" aria-selected="false">Proper meals</button>
-<button class="menu-tab" data-category="thali" role="tab" aria-selected="false">Thalis & platters</button>
-<button class="menu-tab" data-category="drinks" role="tab" aria-selected="false">Drinks & desserts</button>
+<div class="menu-tabs menu-tabs-wrap" role="group" aria-label="Filter menu">
+<button type="button" class="menu-tab active" data-category="all" aria-pressed="true">Everything</button>
+<button type="button" class="menu-tab" data-category="breakfast" aria-pressed="false">Breakfast & chai</button>
+<button type="button" class="menu-tab" data-category="street" aria-pressed="false">Street eats & snacks</button>
+<button type="button" class="menu-tab" data-category="momos" aria-pressed="false">Momos</button>
+<button type="button" class="menu-tab" data-category="mains" aria-pressed="false">Proper meals</button>
+<button type="button" class="menu-tab" data-category="thali" aria-pressed="false">Thalis & platters</button>
+<button type="button" class="menu-tab" data-category="drinks" aria-pressed="false">Drinks & desserts</button>
 </div>
-<div class="menu-full" id="full-menu" aria-live="polite"></div>
+<div class="menu-full" id="full-menu">
+<section class="menu-group" data-category="breakfast">
+  <div class="menu-group-head"><h3>Breakfast &amp; chai</h3><span>10 items</span></div>
+  <div class="menu-row"><div><strong>Special Kadak Masala Chai</strong></div><div class="price">₹20</div></div>
+  <div class="menu-row"><div><strong>Kulhad Chai</strong></div><div class="price">₹30</div></div>
+  <div class="menu-row"><div><strong>Coffee</strong></div><div class="price">₹30</div></div>
+  <div class="menu-row"><div><strong>Bun Maska</strong></div><div class="price">₹30</div></div>
+  <div class="menu-row"><div><strong>Poha</strong></div><div class="price">₹40</div></div>
+  <div class="menu-row"><div><strong>Burger</strong></div><div class="price">₹60</div></div>
+  <div class="menu-row"><div><strong>Cheese Burger</strong></div><div class="price">₹80</div></div>
+  <div class="menu-row"><div><strong>Sandwich (2 Pieces)</strong></div><div class="price">₹45</div></div>
+  <div class="menu-row"><div><strong>Plain Maggie</strong></div><div class="price">₹30</div></div>
+  <div class="menu-row"><div><strong>Vegetable Masala Maggie</strong></div><div class="price">₹50</div></div>
+</section>
+<section class="menu-group" data-category="street">
+  <div class="menu-group-head"><h3>Pizza</h3><span>4 items</span></div>
+  <div class="menu-row"><div><strong>Kulhad Pizza</strong></div><div class="price">₹150</div></div>
+  <div class="menu-row"><div><strong>Cheese Burst Pizza</strong></div><div class="price">₹210</div></div>
+  <div class="menu-row"><div><strong>Tandoori Pizza</strong></div><div class="price">₹220</div></div>
+  <div class="menu-row"><div><strong>Volcanic Fusion Pizza Blast</strong></div><div class="price">₹250</div></div>
+</section>
+<section class="menu-group" data-category="street">
+  <div class="menu-group-head"><h3>Wada Pao</h3><span>4 items</span></div>
+  <div class="menu-row"><div><strong>Masala Wada Pao</strong></div><div class="price">₹30</div></div>
+  <div class="menu-row"><div><strong>Butter Wada Pao</strong></div><div class="price">₹50</div></div>
+  <div class="menu-row"><div><strong>Cheese Wada Pao</strong></div><div class="price">₹55</div></div>
+  <div class="menu-row"><div><strong>Couple Wada Pao</strong></div><div class="price">₹55</div></div>
+</section>
+<section class="menu-group" data-category="momos">
+  <div class="menu-group-head"><h3>Momos</h3><span>9 items</span></div>
+  <div class="menu-row"><div><strong>Steam Momos (8 pieces)</strong><small>Half ₹40</small></div><div class="price">₹60</div></div>
+  <div class="menu-row"><div><strong>Veg Fried Momos</strong><small>Half ₹50</small></div><div class="price">₹90</div></div>
+  <div class="menu-row"><div><strong>Chicken Momos</strong><small>Half ₹50</small></div><div class="price">₹100</div></div>
+  <div class="menu-row"><div><strong>Egg Momos</strong><small>Half ₹50</small></div><div class="price">₹100</div></div>
+  <div class="menu-row"><div><strong>Jhol Momos (8 pieces)</strong></div><div class="price">₹90</div></div>
+  <div class="menu-row"><div><strong>Afghani Momos (8 pieces)</strong></div><div class="price">₹100</div></div>
+  <div class="menu-row"><div><strong>Tandoori Momos (8 pieces)</strong></div><div class="price">₹110</div></div>
+  <div class="menu-row"><div><strong>Achari Momos (8 pieces)</strong></div><div class="price">₹90</div></div>
+  <div class="menu-row"><div><strong>Kurkure Momos (6 pieces)</strong></div><div class="price">₹90</div></div>
+</section>
+<section class="menu-group" data-category="street">
+  <div class="menu-group-head"><h3>Street snacks</h3><span>7 items</span></div>
+  <div class="menu-row"><div><strong>Veg Kebab</strong></div><div class="price">₹60</div></div>
+  <div class="menu-row"><div><strong>Veg Spring Rolls</strong></div><div class="price">₹60</div></div>
+  <div class="menu-row"><div><strong>Chowmin</strong></div><div class="price">₹70</div></div>
+  <div class="menu-row"><div><strong>Achari Chowmin</strong></div><div class="price">₹80</div></div>
+  <div class="menu-row"><div><strong>Spiral Potatoes</strong></div><div class="price">₹70</div></div>
+  <div class="menu-row"><div><strong>Peri Peri Fries</strong></div><div class="price">₹100</div></div>
+  <div class="menu-row"><div><strong>Macroni</strong></div><div class="price">₹80</div></div>
+</section>
+<section class="menu-group" data-category="street">
+  <div class="menu-group-head"><h3>Pasta</h3><span>3 items</span></div>
+  <div class="menu-row"><div><strong>Red Sauce Pasta</strong></div><div class="price">₹110</div></div>
+  <div class="menu-row"><div><strong>White Sauce Pasta</strong></div><div class="price">₹120</div></div>
+  <div class="menu-row"><div><strong>Pink Sauce Pasta</strong></div><div class="price">₹130</div></div>
+</section>
+<section class="menu-group" data-category="mains">
+  <div class="menu-group-head"><h3>Dal &amp; roti</h3><span>6 items</span></div>
+  <div class="menu-row"><div><strong>Dal Tadka</strong></div><div class="price">₹120</div></div>
+  <div class="menu-row"><div><strong>Dal Fry</strong></div><div class="price">₹110</div></div>
+  <div class="menu-row"><div><strong>Dal Makhani</strong></div><div class="price">₹150</div></div>
+  <div class="menu-row"><div><strong>Roti</strong></div><div class="price">₹10</div></div>
+  <div class="menu-row"><div><strong>Lacha Paratha</strong></div><div class="price">₹30</div></div>
+  <div class="menu-row"><div><strong>Partha</strong></div><div class="price">₹25</div></div>
+</section>
+<section class="menu-group" data-category="mains">
+  <div class="menu-group-head"><h3>Rice</h3><span>4 items</span></div>
+  <div class="menu-row"><div><strong>Masala Fried Rice</strong></div><div class="price">₹130</div></div>
+  <div class="menu-row"><div><strong>Schezwan Fried Rice</strong></div><div class="price">₹140</div></div>
+  <div class="menu-row"><div><strong>Paneer Fried Rice</strong></div><div class="price">₹150</div></div>
+  <div class="menu-row"><div><strong>Jeera Rice</strong></div><div class="price">₹110</div></div>
+</section>
+<section class="menu-group" data-category="mains">
+  <div class="menu-group-head"><h3>Paneer &amp; sabji</h3><span>7 items</span></div>
+  <div class="menu-row"><div><strong>Lahori Paneer Korma</strong></div><div class="price">₹230</div></div>
+  <div class="menu-row"><div><strong>Kadhai Paneer</strong></div><div class="price">₹220</div></div>
+  <div class="menu-row"><div><strong>Butter Paneer Massala</strong></div><div class="price">₹220</div></div>
+  <div class="menu-row"><div><strong>Paneer Labadar</strong></div><div class="price">₹230</div></div>
+  <div class="menu-row"><div><strong>Shyam Savera Kofta</strong><small>Wao Pao special</small></div><div class="price">₹250</div></div>
+  <div class="menu-row"><div><strong>Mix Veg Sabji</strong></div><div class="price">₹120</div></div>
+  <div class="menu-row"><div><strong>Mushroom Ki Sabji</strong></div><div class="price">₹180</div></div>
+</section>
+<section class="menu-group" data-category="thali">
+  <div class="menu-group-head"><h3>Thalis</h3><span>3 items</span></div>
+  <div class="menu-row"><div><strong>Thali 1</strong><small>Dal Makhani · 2 Lacha Paratha · Paneer Fried Rice · Salad · Raita</small></div><div class="price">₹180</div></div>
+  <div class="menu-row"><div><strong>Thali 2</strong><small>Dal Tadka · Roti · Jeera Rice · Mix Veg Sabji · Salad · Boondi Raita</small></div><div class="price">₹140</div></div>
+  <div class="menu-row"><div><strong>Thali 3</strong><small>Dal Fry · Roti · Mix Veg Sabji · Masala Raita · Salad · Plain Rice</small></div><div class="price">₹160</div></div>
+</section>
+<section class="menu-group" data-category="thali">
+  <div class="menu-group-head"><h3>Snack platters</h3><span>4 items</span></div>
+  <div class="menu-row"><div><strong>1st Platter</strong><small>Couple Wada Pao · Kurkure Momos · Red Sauce Pasta · Mojito</small></div><div class="price">₹180</div></div>
+  <div class="menu-row"><div><strong>2nd Platter</strong><small>Kulhad Chai · Butter Wada Pao · Tandoori Momos · Peri Peri Fries</small></div><div class="price">₹170</div></div>
+  <div class="menu-row"><div><strong>3rd Platter</strong><small>Burger · Cheese Wada Pao · Blue Lagoon · Maggie</small></div><div class="price">₹150</div></div>
+  <div class="menu-row"><div><strong>4th Platter</strong><small>Coffee · Sandwiches · Masala Wada Pao · Chowmin</small></div><div class="price">₹175</div></div>
+</section>
+<section class="menu-group" data-category="drinks">
+  <div class="menu-group-head"><h3>Drinks &amp; desserts</h3><span>11 items</span></div>
+  <div class="menu-row"><div><strong>Blue Lagoon</strong></div><div class="price">₹70</div></div>
+  <div class="menu-row"><div><strong>Virgin Mojito</strong></div><div class="price">₹60</div></div>
+  <div class="menu-row"><div><strong>Lemontae(s)</strong></div><div class="price">₹50</div></div>
+  <div class="menu-row"><div><strong>Jimmy Mocktails</strong></div><div class="price">₹150</div></div>
+  <div class="menu-row"><div><strong>Hot Chocolate</strong></div><div class="price">₹85</div></div>
+  <div class="menu-row"><div><strong>Popping Boba Drinks</strong></div><div class="price">₹140</div></div>
+  <div class="menu-row"><div><strong>Fruit Bear</strong><small>Customizable according to customer</small></div><div class="price">₹170</div></div>
+  <div class="menu-row"><div><strong>Cold Coffee</strong></div><div class="price">₹90</div></div>
+  <div class="menu-row"><div><strong>Oreo Shake</strong></div><div class="price">₹80</div></div>
+  <div class="menu-row"><div><strong>Pancakes</strong></div><div class="price">₹120</div></div>
+  <div class="menu-row"><div><strong>Creamy Chocolate Mousse</strong></div><div class="price">₹110</div></div>
+</section>
+</div>
 <div class="menu-disclaimer">A quick note: prices and items are transcribed from the supplied menu. Please confirm availability and any recent changes with the restaurant. One Wada Pao item appeared twice in the original menu and has been shown once here.</div>
 </section>
 <section class="menu-cta"><div><div class="section-kicker">SOUNDS LIKE YOUR KIND OF PLACE?</div><h2>We'll save you<br><em>a seat.</em></h2></div><a class="button button-dark" href="index.html#visit">Plan your visit <span>↗</span></a></section></main>
