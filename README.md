@@ -31,6 +31,10 @@ GitHub Pages should use Deploy from a branch → `main` → `/ (root)`.
 
 Expected project URL: https://yadav-prakhar.github.io/Wao-Pao-Site/
 
+## Project memory
+
+The project history and durable decisions are organised as separate notes in the [memory folder](memory/README.md). Read it when changing the brand, founders' story, menu, website scope or community initiatives.
+
 ## Project guidance for contributors and coding agents
 
 Read these before making changes:
