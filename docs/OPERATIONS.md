@@ -20,6 +20,7 @@
 | `inner.css` | Supporting styles for interior pages |
 | `script.js` | Menu filtering and shared navigation interactions |
 | `assets/favicon.svg` | Site favicon |
+| `assets/fonts/` | Self-hosted DM Sans and Playfair Display font files and licence texts |
 
 ## 3. Local preview
 

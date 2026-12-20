@@ -51,6 +51,7 @@ Use the CSS variables rather than introducing near-duplicate colours. Add a toke
 
 - Display/headline: **Playfair Display**, with Georgia fallback.
 - Body/UI: **DM Sans**, with Arial fallback.
+- Both fonts are self-hosted from `assets/fonts/` (SIL Open Font License). Do not load them from a third-party CDN.
 - Headlines are expressive, tight and editorial; use italic emphasis sparingly.
 - Body copy should be short, calm and comfortably readable.
 - Tiny uppercase labels are for section metadata only. Do not use small text for essential instructions.
