@@ -19,3 +19,4 @@
 a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 
 .menu-cta .section-kicker{color:#3f513b}
+main:focus{outline:none}
