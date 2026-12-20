@@ -1,33 +1,32 @@
 # Wao Pao website
 
-A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, CSS and JavaScript so it can be hosted free on GitHub Pages with no build step or paid services.
+A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, CSS and JavaScript so it can be hosted free on GitHub Pages with no build step.
+
+## Pages
+
+- `index.html` — homepage, story, featured menu, community introduction and visit details.
+- `menu.html` — full menu with category filters and prices transcribed from the supplied menu.
+- `community.html` — Good Samaritan board, community photo wall introduction and community dinner concept.
+- `photo-wall.html` — an intentionally empty, styled photo wall waiting for approved customer photographs.
 
 ## Run locally
 
-Open `index.html` in a browser, or run a local static server:
+Open `index.html` in a browser, or run `python3 -m http.server 8000` and visit <http://localhost:8000>.
 
-```bash
-python3 -m http.server 8000
-```
+## GitHub Pages
 
-Then visit <http://localhost:8000>.
+Repository: https://github.com/yadav-prakhar/Wao-Pao-Site
 
-## Publish with GitHub Pages
+In Settings → Pages, choose Deploy from a branch, select `main` and `/ (root)`. The homepage is at https://yadav-prakhar.github.io/Wao-Pao-Site/.
 
-1. Push the contents of this folder to a GitHub repository.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then save.
-5. The site will be served at `https://<username>.github.io/<repository>/`.
+## Update before launch
 
-A custom domain can be added later in the same Pages settings. Add the domain's DNS records at the domain registrar and set the matching CNAME/A records as GitHub instructs.
+- Replace the address, phone/WhatsApp and opening-hours placeholders in `index.html`.
+- Instagram is linked to https://www.instagram.com/wowpao_official/.
+- Add real food and restaurant photos when provided and approved.
+- The photo wall has placeholder artwork only; get explicit permission before displaying identifiable customer photos. A parent/guardian must approve photos of children.
+- Connect a custom domain later through GitHub Pages settings and the registrar's DNS panel.
 
-## Before the public launch
+## Menu notes
 
-Update the address, phone/WhatsApp number and opening hours in `index.html`. Confirm spellings/prices against the current restaurant menu. The menu cards are intentionally hand-picked highlights; the full source menu should be checked and the remaining categories added when prices are confirmed. Replace the illustrated hero/community art with real restaurant and food photographs when the owners provide approved images.
-
-## Notes
-
-- No backend, analytics, database, paid APIs or ordering system.
-- All menu interactions run in the browser.
-- The site currently shows contact details as placeholders because verified details were not present in the project source files.
+Prices are in INR and are transcribed from the supplied menu. The duplicated Cheese Wada Pao entry is shown once. Item spellings are preserved where possible; confirm current spelling, prices and availability with the restaurant.
