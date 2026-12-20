@@ -1,32 +1,66 @@
 # Wao Pao website
 
-A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, CSS and JavaScript so it can be hosted free on GitHub Pages with no build step.
+A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, CSS and vanilla JavaScript so it can be hosted on GitHub Pages with no build step.
+
+**Brand idea:** Good food. Good people. Good things happen here.
 
 ## Pages
 
 - `index.html` — homepage, story, featured menu, community introduction and visit details.
 - `menu.html` — full menu with category filters and prices transcribed from the supplied menu.
-- `community.html` — Good Samaritan board, community photo wall introduction and community dinner concept.
-- `photo-wall.html` — an intentionally empty, styled photo wall waiting for approved customer photographs.
+- `community.html` — Good Samaritan Board, photo wall introduction and Community Table concept.
+- `photo-wall.html` — photo wall landing page waiting for approved community photographs.
 
 ## Run locally
 
-Open `index.html` in a browser, or run `python3 -m http.server 8000` and visit <http://localhost:8000>.
+Open `index.html` in a browser, or run:
 
-## GitHub Pages
+```bash
+python3 -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+No install or build command is required.
+
+## Hosting
 
 Repository: https://github.com/yadav-prakhar/Wao-Pao-Site
 
-In Settings → Pages, choose Deploy from a branch, select `main` and `/ (root)`. The homepage is at https://yadav-prakhar.github.io/Wao-Pao-Site/.
+GitHub Pages should use Deploy from a branch → `main` → `/ (root)`.
 
-## Update before launch
+Expected project URL: https://yadav-prakhar.github.io/Wao-Pao-Site/
 
-- Replace the address, phone/WhatsApp and opening-hours placeholders in `index.html`.
-- Instagram is linked to https://www.instagram.com/wowpao_official/.
-- Add real food and restaurant photos when provided and approved.
-- The photo wall has placeholder artwork only; get explicit permission before displaying identifiable customer photos. A parent/guardian must approve photos of children.
-- Connect a custom domain later through GitHub Pages settings and the registrar's DNS panel.
+## Project guidance for contributors and coding agents
+
+Read these before making changes:
+
+- [AGENTS.md](AGENTS.md) — mandatory instructions for AI agents and automated contributors.
+- [Design system](docs/DESIGN.md) — visual identity, colours, typography, layout and accessibility.
+- [Content and voice guide](docs/CONTENT_GUIDE.md) — brand story, tone, menu and community language.
+- [Operations guide](docs/OPERATIONS.md) — local preview, deployment, menu updates, photo consent and business details.
+- [Product roadmap](docs/ROADMAP.md) — current scope, phased community ideas and explicit non-goals.
+- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md) — change summary and verification checklist.
+
+## Current details to confirm
+
+- Restaurant address.
+- Phone / WhatsApp number.
+- Opening hours.
+- Menu item names, prices and current availability.
+- Real food and restaurant photographs, with permission where people are identifiable.
+- Custom domain (can be connected later).
+
+Official Instagram: https://www.instagram.com/wowpao_official/
 
 ## Menu notes
 
-Prices are in INR and are transcribed from the supplied menu. The duplicated Cheese Wada Pao entry is shown once. Item spellings are preserved where possible; confirm current spelling, prices and availability with the restaurant.
+Menu prices are in INR and were transcribed from supplied menu photographs. The duplicated Cheese Wada Pao entry is shown once. Confirm spellings, prices, portion options, ingredients and availability with the restaurant before treating the website menu as final.
+
+## Operating principles
+
+- Keep the site static, simple and inexpensive to maintain.
+- Food stays central; community is part of the restaurant's personality, not a marketing gimmick.
+- Never invent business details, menu claims, customer stories, event dates or testimonials.
+- Obtain permission before publishing identifiable customer photos or personal stories; obtain parent/guardian permission for minors.
+- Do not add ordering, payments, accounts, public uploads or backend services without an explicit product decision and an operational owner.
