@@ -59,11 +59,10 @@ The following details must be supplied and confirmed by the restaurant owners:
 
 When details are confirmed:
 1. Update the visit section in `index.html`.
-2. Update the contact-details list/placeholders in the same page.
-3. If appropriate, add address and contact links to the footer or relevant pages without crowding navigation.
-4. Verify mobile tap targets for phone and map links.
-5. Remove stale “coming soon” language.
-6. Update this document if the operational process changes.
+2. If appropriate, add address and contact links to the footer or relevant pages without crowding navigation.
+3. Verify mobile tap targets for phone and map links.
+4. Remove stale “coming soon” language.
+5. Update this document if the operational process changes.
 
 ## 6. Menu maintenance
 
