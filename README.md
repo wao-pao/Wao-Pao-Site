@@ -11,6 +11,24 @@ A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, C
 - `community.html` — Good Samaritan Board, photo wall introduction and Community Table concept.
 - `photo-wall.html` — photo wall landing page waiting for approved community photographs.
 
+## Project structure
+
+- `styles.css` — design tokens, self-hosted font declarations, shared layout, components and accessibility states.
+- `inner.css` — interior-page styles and breadcrumb.
+- `script.js` — menu filtering, mobile navigation behaviour and the footer year.
+- `assets/` — favicon and self-hosted fonts with their licence texts.
+- `docs/` — design, content, operations and roadmap guidance.
+- `memory/` — durable project decisions and source notes.
+- `.github/PULL_REQUEST_TEMPLATE.md` — change verification checklist.
+
+## Accessibility and quality baseline
+
+- Static hosting only: no build step, backend, trackers or third-party requests. Fonts are self-hosted from `assets/fonts/`.
+- Every page has a skip link, keyboard-operable navigation and menu filters, visible focus states, semantic headings/landmarks and reduced-motion support.
+- Colours follow the contrast rules in `docs/DESIGN.md`; small accent text uses `--accent-text` rather than `--orange`.
+- Every page has a unique title, meta description, theme colour, favicon and Open Graph basics. Canonical URLs and share images wait for the custom domain and approved imagery.
+- Content and menu items remain visible and usable if JavaScript is disabled; script only adds filtering, the mobile menu toggle and the footer year.
+
 ## Run locally
 
 Open `index.html` in a browser, or run:
@@ -42,7 +60,7 @@ Read these before making changes:
 - [AGENTS.md](AGENTS.md) — mandatory instructions for AI agents and automated contributors.
 - [Design system](docs/DESIGN.md) — visual identity, colours, typography, layout and accessibility.
 - [Content and voice guide](docs/CONTENT_GUIDE.md) — brand story, tone, menu and community language.
-- [Operations guide](docs/OPERATIONS.md) — local preview, deployment, menu updates, photo consent and business details.
+- [Operations guide](docs/OPERATIONS.md) — local preview, deployment, metadata, menu updates, accessibility checks, photo consent and business details.
 - [Product roadmap](docs/ROADMAP.md) — current scope, phased community ideas and explicit non-goals.
 - [Pull request template](.github/PULL_REQUEST_TEMPLATE.md) — change summary and verification checklist.
 

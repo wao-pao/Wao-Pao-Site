@@ -126,3 +126,12 @@ Current unconfirmed details:
 - Custom domain.
 
 Use explicit placeholders in development. Do not leave a live-looking fake phone number, address, opening time, event date, review or testimonial. Once the restaurant supplies a detail, update all places where it appears and remove the placeholder.
+
+## 8. Metadata, links and alt text
+
+- Page titles follow the existing pattern: a descriptive page name plus “— Wao Pao” (for example “The Menu — Wao Pao”, “Our People — Wao Pao”, “Photo Wall — Wao Pao”). The homepage uses “Wao Pao — Good Food. Good People.”
+- Meta descriptions are one plain sentence describing what a visitor will find on that page, using approved facts only. Keep the matching Open Graph copy (`og:title`, `og:description`, `og:site_name`) aligned with the page's approved wording and purpose whenever content changes.
+- Write link and button labels that make sense out of context (“Explore our community”, “Follow along on Instagram”), not “Click here”.
+- Decorative glyphs and arrows inside links or buttons are hidden from assistive technology (`aria-hidden="true"`); the visible text carries the meaning.
+- Meaningful illustrations carry a short, accurate `aria-label` or `alt`; purely decorative artwork is hidden. When real photos are added, describe what is visible without guessing names, relationships or private details.
+- Placeholder copy must read as a placeholder. Never phrase missing details as though they were confirmed facts.

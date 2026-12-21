@@ -1,6 +1,7 @@
 # Website project decisions
 
 **Last consolidated:** 20 December 2026  
+**Updated:** 20 December 2026 (implementation sync with accessibility, fonts, progressive enhancement and metadata).  
 **Sources:** Website planning conversation on 19–20 December 2026; current repository files and documentation inspected 20 December 2026.
 
 ## Goal
@@ -23,7 +24,18 @@ The repository currently contains:
 - `menu.html` — full menu and category filters.
 - `community.html` — Good Samaritan Board, photo wall introduction and Community Table concept.
 - `photo-wall.html` — photo wall landing page awaiting approved community photographs.
-- `styles.css`, `inner.css`, `script.js`, and `assets/`.
+- `styles.css`, `inner.css`, and `script.js`.
+- `assets/` — favicon plus self-hosted DM Sans and Playfair Display WOFF2 files and OFL licence texts.
+
+## Implementation sync — 20 December 2026
+
+A review of the repository after the latest site changes confirmed these implementation facts (operational rules live in `AGENTS.md` and `docs/`):
+
+- Fonts are self-hosted in `assets/fonts/` (SIL Open Font License) with `font-display: swap`; the site makes no third-party font, script or tracker requests.
+- Accessibility baseline: skip link to `<main id="main" tabindex="-1">`, visible `:focus-visible` outlines, `aria-current`/`aria-pressed`/`aria-expanded`/`aria-controls`, decorative glyphs hidden with `aria-hidden`, `prefers-reduced-motion` support, and `overflow-x: clip` to prevent horizontal page overflow.
+- Contrast-driven tokens: `--muted` is `#655e54`, `--orange` is `#d95f36` (large display/decor only), and `--accent-text` is `#b94a25` for small accent text and links on cream/paper.
+- Progressive enhancement uses an inline `js` class on `<html>`: all menu items and mobile nav links stay visible without JavaScript, while filter tabs are hidden until script runs. The mobile navigation toggle closes on Escape (returning focus), outside click, link click and breakpoint change.
+- All four pages carry unique titles/descriptions plus Open Graph basics (`og:site_name`, `og:title`, `og:description`, `og:type`), `theme-color` and favicon. Canonical URLs, `og:url` and `og:image` remain unset until the custom domain and approved share imagery exist.
 
 ## Technical constraints
 

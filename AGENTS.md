@@ -13,10 +13,12 @@ Wao Pao is first a restaurant with a heart—not an NGO, charity campaign, food-
 ## Read before changing things
 
 1. `README.md` for project structure and setup.
-2. `docs/DESIGN.md` for visual identity and interaction rules.
+2. `docs/DESIGN.md` for visual identity, tokens, components and accessibility rules.
 3. `docs/CONTENT_GUIDE.md` for voice, story and factuality rules.
-4. `docs/OPERATIONS.md` for menu, contact, image and community-content procedures.
+4. `docs/OPERATIONS.md` for menu, metadata, contact, image and community-content procedures.
 5. `docs/ROADMAP.md` for the intended scope and sequencing.
+6. `memory/README.md` for durable brand, menu and community decisions and their context.
+7. `.github/PULL_REQUEST_TEMPLATE.md` for the change verification checklist.
 
 ## Non-negotiable product principles
 
@@ -28,6 +30,7 @@ Wao Pao is first a restaurant with a heart—not an NGO, charity campaign, food-
 - Preserve the existing identity and content unless a task explicitly asks for a redesign.
 - Do not turn personal acts of kindness or the brothers' difficult experiences into promotional gimmicks.
 - Do not introduce online ordering, accounts, payments, databases or a backend unless explicitly requested and separately scoped.
+- Do not regress accessibility or contrast: keep the skip link, keyboard-operable controls, visible focus states, reduced-motion support and readable text.
 
 ## Technical constraints
 
@@ -36,8 +39,11 @@ Wao Pao is first a restaurant with a heart—not an NGO, charity campaign, food-
 - Keep paths relative so the site works at the GitHub Pages project path and on a future custom domain.
 - Keep shared visual styles in `styles.css`; page-specific additions may live in `inner.css`.
 - Keep shared browser behaviour in `script.js`. Avoid duplicating logic across pages.
-- Use semantic HTML, descriptive page titles, useful meta descriptions, keyboard-accessible controls and visible focus states.
-- Use progressive enhancement: content should remain understandable if JavaScript fails.
+- Use semantic HTML, descriptive unique page titles, useful meta descriptions and the existing metadata baseline: `theme-color`, favicon and Open Graph basics (`og:site_name`, `og:title`, `og:description`, `og:type`). Update all of them when a page's purpose or content changes. Do not add canonical/`og:url`/`og:image` until the domain and approved share image exist.
+- Self-host fonts in `assets/fonts/` via the `@font-face` rules in `styles.css`. Do not load Google Fonts, CDNs, images or other external requests.
+- Use CSS tokens from `:root` and follow the contrast rules in `docs/DESIGN.md`: `--accent-text` for small accent text and links on cream/paper; `--orange` for large display text, icons and decoration only. Never rely on colour alone to communicate state.
+- Keep the accessibility baseline on every page: skip link targeting `<main id="main" tabindex="-1">`, visible `:focus-visible` states, semantic landmarks and headings, real `<button>` elements for actions, `aria-current`/`aria-pressed`/`aria-expanded` where relevant, hidden decorative glyphs, and `prefers-reduced-motion` support.
+- Use progressive enhancement via the inline `js` class on `<html>`: without JavaScript, page content, menu items and mobile nav links must remain visible and usable (menu filter tabs may be hidden until script runs).
 - Avoid adding third-party scripts, trackers, cookies, embeds or external services without explicit approval.
 - External links that open a new tab must use `rel="noopener"`.
 - Do not commit secrets, private customer information, unapproved photos or credentials.
@@ -74,12 +80,12 @@ Before editing:
 
 After editing:
 1. Check all relative links and asset paths.
-2. Check navigation across every page.
-3. Test menu filters and mobile navigation if touched.
-4. Check keyboard access, focus visibility, readable contrast and reduced-motion behaviour.
-5. Check at narrow mobile width and desktop width.
+2. Check navigation across every page, including `aria-current` and active filter states.
+3. Test menu filters and mobile navigation if touched: keyboard operation, `aria-pressed`/`aria-expanded`, Escape closes the mobile menu and returns focus.
+4. Check keyboard access from the skip link, visible focus states, contrast against the actual background, `prefers-reduced-motion`, and no horizontal page overflow at 320–375 px, 768 px and desktop widths.
+5. Confirm content and navigation still make sense with JavaScript disabled, and check for unintended third-party network requests.
 6. Check the browser console for errors when browser tooling is available.
-7. Update documentation when a design decision, content source, workflow or operational rule changes.
+7. Keep page metadata (`title`, description, `og:*`, `theme-color`) and documentation in sync when content or decisions change. Update `docs/DESIGN.md`, `docs/OPERATIONS.md` or the relevant `memory/` note when a design decision, content source, workflow or operational rule changes.
 8. Summarise files changed, checks performed, known limitations and anything requiring owner confirmation.
 
 ## Pull request / commit expectations
@@ -92,4 +98,4 @@ After editing:
 
 ## Definition of done
 
-A change is complete when it fits the brand, works on mobile and desktop, preserves static hosting, uses accurate approved content, respects privacy, has working links, and includes any necessary documentation.
+A change is complete when it fits the brand, works on mobile and desktop, preserves static hosting with no third-party requests, uses accurate approved content, respects privacy and accessibility, has working links and accurate metadata, and includes any necessary documentation.
