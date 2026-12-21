@@ -69,7 +69,7 @@ The longer menu story may be used as a source, but should be checked with the br
 - Invite a conversation, never guarantee the kitchen can make a dish: “Tell us what you have in mind on WhatsApp and we'll let you know what's possible.”
 - Do not imply online ordering, payment, delivery or instant confirmation. Staff reply manually on WhatsApp.
 - The prefilled message reads: “Hi Wao Pao! I'd like to request a custom dish. Here's what I'm craving: ”
-- Keep the same wording on the menu page callout, the repeat link at the bottom of the menu and the links page.
+- Keep the same wording on the menu page custom dish group and the links page card.
 
 ## 5. Community language
 

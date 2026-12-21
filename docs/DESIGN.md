@@ -102,6 +102,7 @@ Use the CSS variables rather than introducing near-duplicate colours. Add a toke
 - Filter tabs are hidden until the inline script adds the `js` class to `<html>` (`.js .menu-tabs`). Without JavaScript, all menu items remain visible and readable.
 - Active filter state is not colour-only: the active tab gets a check mark via CSS (`::before`) and `aria-pressed="true"`; filtering toggles the `hidden` attribute on items/groups (`[hidden] { display: none !important }`).
 - Homepage tabs sit in a horizontal scroll row; the full menu page tabs wrap (`.menu-tabs-wrap`).
+- On the full menu page, the custom dish callout is its own menu group at the end (`data-category="custom"`) and has a matching "Custom dish" pill. The unselected custom pill uses the yellow accent with ink text; when selected it uses the standard green/white active pill state and check mark.
 - Use readable item names and right-aligned prices.
 - Include variants/portion notes only when present in the source.
 - Keep menu availability and price caveats visible but unobtrusive.
@@ -109,7 +110,8 @@ Use the CSS variables rather than introducing near-duplicate colours. Add a toke
 
 ### Quick links page and custom dish request
 - `links.html` is a QR-first utility page: single narrow column (max ~580 px), brand lockup, no site navigation or announcement strip, and large full-width tap targets. Primary cards use ink for the menu, green for the WhatsApp custom dish card and paper for call/directions; secondary links share one paper list with dividers. It must work without JavaScript and make no third-party requests.
-- The custom dish request is a full-width green callout band on `menu.html` with a yellow button, not a pill inside the filter group and not a standard dark button. A small repeat text link sits after the menu disclaimer. The same CTA appears on `links.html` as a green card.
+- The custom dish request is a full-width green callout band at the end of the menu groups on `menu.html` (spanning both menu columns on desktop) with a yellow button, not a standard dark button. It appears alongside the "Everything" pill and can be filtered to with its own "Custom dish" pill. The same CTA appears on `links.html` as a green card.
+- The menu card on `links.html` links to `menu.html#menu`, landing on the menu section with the "Everything" pill rather than the top of the page.
 - Copy invites a conversation and never promises the dish can be made. Mechanics are a prefilled `wa.me` deep link only; no form, backend or ordering system.
 - Contrast on green surfaces: use `#ffe9a8` for small labels, `#fff8eb` for body copy and reserve yellow for large display text, arrows or dark-ink buttons. On links cards, focus outlines use ink so they stay visible against the cream page; over the green callout, the button focus outline uses cream.
 

@@ -21,7 +21,7 @@ Create a simple, free or near-zero-cost online presence that Wao Pao can promote
 
 The repository currently contains:
 - `index.html` — homepage, story, featured menu, community introduction and visit details.
-- `menu.html` — full menu and category filters, with a custom dish request callout (top) and repeat link (bottom).
+- `menu.html` — full menu and category filters, with the custom dish request as its own menu group and filter pill at the end.
 - `links.html` — quick links page for the table QR code: menu, custom dish request, call, directions and site links.
 - `community.html` — Good Samaritan Board, photo wall introduction and Community Table concept.
 - `photo-wall.html` — photo wall landing page awaiting approved community photographs.
@@ -42,7 +42,7 @@ A review of the repository after the latest site changes confirmed these impleme
 
 - The owner confirmed the public business details: phone/WhatsApp +91 80770 22169, address Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand, and opening hours 8 AM – 12 midnight. Opening days and any weekly closure were not specified; do not claim "open daily".
 - Added `links.html`, a mobile-first quick links page intended to be the destination of a QR code on restaurant tables. Primary links: menu, custom dish request on WhatsApp, call and Google Maps directions. Secondary links: story, community, photo wall and Instagram.
-- Added custom dish requests: a green callout band at the top of `menu.html`, a small repeat link at the bottom, and a card on `links.html`, all opening WhatsApp with a prefilled message. This is a static deep link only — no form, backend, payments or online ordering. Copy says staff will let people know what's possible.
+- Added custom dish requests: a green callout band at the end of the menu groups (`menu.html`, selectable via its own "Custom dish" pill) and a card on `links.html`, all opening WhatsApp with a prefilled message. This is a static deep link only — no form, backend, payments or online ordering. Copy says staff will let people know what's possible.
 - Added "Links" to the footer of every page and updated visit details on `index.html` with tap-to-call, WhatsApp, Google Maps and current hours.
 - The table QR code itself is not generated or stored yet; generate it from the final deployed URL or custom domain.
 

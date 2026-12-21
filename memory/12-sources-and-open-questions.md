@@ -25,7 +25,7 @@
 5. **Business details, links page and custom dish request — 21 December 2026**
    - Owner supplied the public phone/WhatsApp number, address and opening hours (8 AM – 12 midnight).
    - Approved a quick links page (`links.html`) for a table QR code and Google Maps directions link.
-   - Approved custom dish requests via a prefilled WhatsApp link on the menu, with a top callout, bottom repeat link and links page card. Confirmed this is WhatsApp-only, not an ordering system.
+   - Approved custom dish requests via a prefilled WhatsApp link on the menu, with a menu group at the end selectable by its own pill and a links page card. Confirmed this is WhatsApp-only, not an ordering system.
 
 ### Uploaded project source files
 

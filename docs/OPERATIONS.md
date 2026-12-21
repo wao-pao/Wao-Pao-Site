@@ -13,7 +13,7 @@
 | File | Purpose |
 |---|---|
 | `index.html` | Homepage, story, featured menu, community introduction, visit details |
-| `menu.html` | Full menu, category filters and custom dish request links (top callout and bottom repeat link) |
+| `menu.html` | Full menu, category filters and custom dish request menu group (with its own filter pill) |
 | `links.html` | Quick links page for the table QR code: menu, custom dish request, call, directions and site links |
 | `community.html` | Photo wall introduction, Good Samaritan Board and Community Table |
 | `photo-wall.html` | Community photo wall landing page and consent guidance |
@@ -70,7 +70,7 @@ Confirmed with the restaurant owners on 21 December 2026:
 Where these details appear:
 - `index.html` visit card: address links to a Google Maps search, phone uses `tel:+918077022169`, WhatsApp uses `https://wa.me/918077022169`.
 - `links.html`: header hours chip, call card, directions card and footer contact block.
-- `menu.html`: custom dish callout and bottom repeat link use `wa.me/918077022169?text=...`.
+- `menu.html`: custom dish callout uses `wa.me/918077022169?text=...`.
 - Footer on every page links to `links.html`.
 
 When any detail changes:
@@ -107,7 +107,7 @@ Do not advertise a dish category (such as Thai) if the current menu does not inc
 
 ### Custom dish requests
 
-- The top callout and bottom repeat link on `menu.html`, plus the custom dish card on `links.html`, open WhatsApp with a prefilled message: “Hi Wao Pao! I'd like to request a custom dish. Here's what I'm craving: ”.
+- The custom dish menu group on `menu.html`, plus the custom dish card on `links.html`, open WhatsApp with a prefilled message: “Hi Wao Pao! I'd like to request a custom dish. Here's what I'm craving: ”.
 - This is a static `wa.me` deep link only. It stores nothing on the website, has no form or backend and does not introduce online ordering, payments or delivery.
 - Staff confirm availability and reply manually on WhatsApp. Copy must never promise that a requested dish can be made; keep "we'll let you know what's possible" wording.
 - If the restaurant changes its WhatsApp number, update every prefilled link on `menu.html` and `links.html`, plus the plain WhatsApp links on `index.html` and `links.html`.
