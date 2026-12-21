@@ -107,6 +107,12 @@ Use the CSS variables rather than introducing near-duplicate colours. Add a toke
 - Keep menu availability and price caveats visible but unobtrusive.
 - Never invent food photography or dietary symbols.
 
+### Quick links page and custom dish request
+- `links.html` is a QR-first utility page: single narrow column (max ~580 px), brand lockup, no site navigation or announcement strip, and large full-width tap targets. Primary cards use ink for the menu, green for the WhatsApp custom dish card and paper for call/directions; secondary links share one paper list with dividers. It must work without JavaScript and make no third-party requests.
+- The custom dish request is a full-width green callout band on `menu.html` with a yellow button, not a pill inside the filter group and not a standard dark button. A small repeat text link sits after the menu disclaimer. The same CTA appears on `links.html` as a green card.
+- Copy invites a conversation and never promises the dish can be made. Mechanics are a prefilled `wa.me` deep link only; no form, backend or ordering system.
+- Contrast on green surfaces: use `#ffe9a8` for small labels, `#fff8eb` for body copy and reserve yellow for large display text, arrows or dark-ink buttons. On links cards, focus outlines use ink so they stay visible against the cream page; over the green callout, the button focus outline uses cream.
+
 ### Community
 - The community page should feel warm and inviting, not like a campaign microsite.
 - Separate the initiatives clearly: photo wall, Good Samaritan Board and Community Table.

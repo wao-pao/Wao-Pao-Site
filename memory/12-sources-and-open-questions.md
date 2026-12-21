@@ -22,6 +22,10 @@
 4. **Community engagement discussion — 20 December 2026**
    - User questioned the 10% discount for self-reported good deeds and asked for other ways to engage people.
    - The strategy developed a community wall, photo project, Good Samaritan Board, monthly recognition, Pay It Forward, Community Table, weekly prompts, local talent and neighbourhood activities.
+5. **Business details, links page and custom dish request — 21 December 2026**
+   - Owner supplied the public phone/WhatsApp number, address and opening hours (8 AM – 12 midnight).
+   - Approved a quick links page (`links.html`) for a table QR code and Google Maps directions link.
+   - Approved custom dish requests via a prefilled WhatsApp link on the menu, with a top callout, bottom repeat link and links page card. Confirmed this is WhatsApp-only, not an ordering system.
 
 ### Uploaded project source files
 
@@ -41,14 +45,20 @@
 
 These repository documents already encode the implementation rules, content safeguards and product scope. The memory notes explain the originating conversations and preserve source-level details, including historical menu data.
 
+## Confirmed business details (owner, 21 December 2026)
+
+- Address: Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand.
+- Phone / WhatsApp: +91 80770 22169.
+- Opening hours: 8 AM – 12 midnight.
+- Opening days / weekly closure: not specified — do not claim "open daily".
+
 ## Open questions requiring owner confirmation
 
 ### Business details
-- Exact public address.
-- Public phone / WhatsApp number.
-- Opening days and hours.
+- Opening days and any weekly or holiday closure.
 - Whether table bookings or group enquiries should be supported.
 - Actual custom domain, registrar and purchase status.
+- Whether to generate and print the table QR code for GitHub Pages URL now or wait for a custom domain (planned for after the final URL is settled).
 
 ### Menu
 - Confirm all item names, spellings, prices and availability.
@@ -71,8 +81,9 @@ These repository documents already encode the implementation rules, content safe
 ### Website and ordering
 - Verify GitHub Pages deployment status before calling the site live.
 - Decide if/when to buy a domain.
-- Decide whether ordering is in scope. WhatsApp prefilled ordering was discussed but not confirmed.
-- If ordering is approved, confirm pickup/delivery scope, hours, cut-off, slot capacity, order confirmation, payment and who handles incoming requests.
+- Quick links page (`links.html`), the Google Maps search link and prefilled WhatsApp custom dish requests are approved and implemented (21 December 2026).
+- Decide whether full ordering is in scope. WhatsApp prefilled ordering was discussed but not confirmed; only custom dish requests are approved so far.
+- If full ordering is approved, confirm pickup/delivery scope, hours, cut-off, slot capacity, order confirmation, payment and who handles incoming requests.
 
 ## Confidence labels for future edits
 

@@ -20,3 +20,7 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 
 .menu-cta .section-kicker{color:#3f513b}
 main:focus{outline:none}
+
+/* Visit details in the homepage card */
+.visit-details a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#c9bfb0}
+.visit-details a:hover{color:var(--accent-text)}

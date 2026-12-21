@@ -7,7 +7,8 @@ A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, C
 ## Pages
 
 - `index.html` — homepage, story, featured menu, community introduction and visit details.
-- `menu.html` — full menu with category filters and prices transcribed from the supplied menu.
+- `menu.html` — full menu with category filters and prices transcribed from the supplied menu, plus a WhatsApp request link for custom dishes.
+- `links.html` — quick links page for the table QR code: menu, custom dish request, call, directions and site links.
 - `community.html` — Good Samaritan Board, photo wall introduction and Community Table concept.
 - `photo-wall.html` — photo wall landing page waiting for approved community photographs.
 
@@ -64,14 +65,23 @@ Read these before making changes:
 - [Product roadmap](docs/ROADMAP.md) — current scope, phased community ideas and explicit non-goals.
 - [Pull request template](.github/PULL_REQUEST_TEMPLATE.md) — change summary and verification checklist.
 
+## Business details
+
+Confirmed with the owner on 21 December 2026:
+
+- Phone / WhatsApp: +91 80770 22169
+- Address: Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand
+- Opening hours: 8 AM – 12 midnight
+- Opening days: not specified; avoid claiming "open daily" until confirmed.
+
 ## Current details to confirm
 
-- Restaurant address.
-- Phone / WhatsApp number.
-- Opening hours.
 - Menu item names, prices and current availability.
 - Real food and restaurant photographs, with permission where people are identifiable.
+- Opening days and any weekly closure.
 - Custom domain (can be connected later).
+
+The table QR code is not stored in the repository. Generate it from the final deployed `links.html` URL once the URL or custom domain is settled.
 
 Official Instagram: https://www.instagram.com/wowpao_official/
 

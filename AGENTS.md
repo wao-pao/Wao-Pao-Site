@@ -29,7 +29,7 @@ Wao Pao is first a restaurant with a heart—not an NGO, charity campaign, food-
 - Be honest about missing information. Use clearly labelled placeholders rather than invented addresses, phone numbers, hours, events, prices, reviews or photos.
 - Preserve the existing identity and content unless a task explicitly asks for a redesign.
 - Do not turn personal acts of kindness or the brothers' difficult experiences into promotional gimmicks.
-- Do not introduce online ordering, accounts, payments, databases or a backend unless explicitly requested and separately scoped.
+- Do not introduce online ordering, accounts, payments, databases or a backend unless explicitly requested and separately scoped. Custom dish requests use a static prefilled WhatsApp deep link only; the restaurant confirms availability and replies manually.
 - Do not regress accessibility or contrast: keep the skip link, keyboard-operable controls, visible focus states, reduced-motion support and readable text.
 
 ## Technical constraints
@@ -51,7 +51,7 @@ Wao Pao is first a restaurant with a heart—not an NGO, charity campaign, food-
 ## Content and factuality
 
 - The official Instagram account currently supplied by the owner is https://www.instagram.com/wowpao_official/.
-- The restaurant address, phone/WhatsApp number and opening hours are not yet confirmed. Keep placeholders until supplied.
+- Confirmed business details (owner, 21 December 2026): address Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand; phone/WhatsApp +91 80770 22169; hours 8 AM – 12 midnight. Opening days are not confirmed — do not claim "open daily".
 - The domain name is not yet selected. Do not hard-code assumptions about it.
 - The restaurant began on 2 April; it started as a small cart and grew into a café/restaurant. The founders are three brothers.
 - Tell the founders' story with dignity and restraint. Emphasise love of food, perseverance, hospitality, respect and looking out for people. Do not embellish or sensationalise incidents.

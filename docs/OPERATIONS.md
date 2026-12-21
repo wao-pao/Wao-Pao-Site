@@ -13,7 +13,8 @@
 | File | Purpose |
 |---|---|
 | `index.html` | Homepage, story, featured menu, community introduction, visit details |
-| `menu.html` | Full menu and category filters |
+| `menu.html` | Full menu, category filters and custom dish request links (top callout and bottom repeat link) |
+| `links.html` | Quick links page for the table QR code: menu, custom dish request, call, directions and site links |
 | `community.html` | Photo wall introduction, Good Samaritan Board and Community Table |
 | `photo-wall.html` | Community photo wall landing page and consent guidance |
 | `styles.css` | Shared site styles, colour tokens, self-hosted font declarations and accessibility/focus states |
@@ -59,19 +60,24 @@ After a commit, allow GitHub Pages to finish its deployment. Verify the live URL
 
 ## 6. Updating business information
 
-The following details must be supplied and confirmed by the restaurant owners:
-- Full public-facing address, including city and postal code.
-- Public phone / WhatsApp number.
-- Opening days and hours, including holiday caveats if needed.
-- Any booking or group-dining contact method.
-- Custom domain (when purchased).
+Confirmed with the restaurant owners on 21 December 2026:
+- Address: Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand.
+- Phone / WhatsApp: +91 80770 22169 (India country code +91).
+- Opening hours: 8 AM – 12 midnight.
+- Opening days: not specified. Do not claim "open daily" until the owners confirm whether there is a weekly closure or holiday schedule.
+- Custom domain: not purchased yet.
 
-When details are confirmed:
-1. Update the visit section in `index.html`.
-2. If appropriate, add address and contact links to the footer or relevant pages without crowding navigation.
-3. Verify mobile tap targets for phone and map links.
-4. Remove stale “coming soon” language.
-5. Update this document if the operational process changes.
+Where these details appear:
+- `index.html` visit card: address links to a Google Maps search, phone uses `tel:+918077022169`, WhatsApp uses `https://wa.me/918077022169`.
+- `links.html`: header hours chip, call card, directions card and footer contact block.
+- `menu.html`: custom dish callout and bottom repeat link use `wa.me/918077022169?text=...`.
+- Footer on every page links to `links.html`.
+
+When any detail changes:
+1. Update every place listed above, including the prefilled WhatsApp deep links if the number changes.
+2. Verify mobile tap targets for phone, WhatsApp and map links.
+3. Update this document, `README.md`, `docs/CONTENT_GUIDE.md`, `AGENTS.md` and the relevant memory notes.
+4. Remove stale "coming soon" or placeholder language if any remains.
 
 ## 7. Menu maintenance
 
@@ -88,6 +94,23 @@ Before a menu update:
 8. Record unresolved questions in the change summary.
 
 Do not advertise a dish category (such as Thai) if the current menu does not include confirmed items for it.
+
+### Quick links page and table QR code
+
+`links.html` is a static, single-column link hub intended to be the destination of a QR code placed on restaurant tables.
+
+- Generate the QR code only after the final deployed URL (or custom domain) is settled. The QR image is not stored in this repository and its URL cannot change silently once printed.
+- Keep the page minimal: brand lockup, short welcome, large tap targets, no full site navigation and no third-party requests.
+- Primary links are the menu, custom dish request on WhatsApp, call and directions; secondary links cover our story, community, photo wall and Instagram.
+- The page must remain usable without JavaScript and pass the same focus, contrast and overflow checks as other pages.
+- When adding, removing or renaming a link, update the page copy and check the `aria-labelledby` groups still describe their links.
+
+### Custom dish requests
+
+- The top callout and bottom repeat link on `menu.html`, plus the custom dish card on `links.html`, open WhatsApp with a prefilled message: “Hi Wao Pao! I'd like to request a custom dish. Here's what I'm craving: ”.
+- This is a static `wa.me` deep link only. It stores nothing on the website, has no form or backend and does not introduce online ordering, payments or delivery.
+- Staff confirm availability and reply manually on WhatsApp. Copy must never promise that a requested dish can be made; keep "we'll let you know what's possible" wording.
+- If the restaurant changes its WhatsApp number, update every prefilled link on `menu.html` and `links.html`, plus the plain WhatsApp links on `index.html` and `links.html`.
 
 ## 8. Photo and community submission workflow
 
@@ -142,12 +165,14 @@ Run these before reporting a UI change complete:
 - [ ] No horizontal page overflow at 320–375 px, 768 px and desktop widths; the rotated ticker and other decorative artwork stay clipped inside their containers.
 - [ ] JavaScript disabled: content, menu items and mobile nav links remain visible and navigable; filter tabs may be hidden.
 - [ ] No third-party requests in the network panel; fonts load from `assets/fonts/`.
+- [ ] Quick links page: primary cards and secondary rows are large, tappable targets at 320–375 px, focus outlines remain visible on dark and green cards, and all `wa.me`, `tel:` and map links resolve as intended.
 - [ ] Page title, meta description and Open Graph tags still match the page.
 - [ ] Browser console has no errors.
 
 ## 12. Launch checklist
 
-- [ ] Address, phone/WhatsApp and hours confirmed.
+- [x] Address, phone/WhatsApp and hours confirmed (21 December 2026).
+- [ ] Opening days / weekly closure confirmed.
 - [ ] Menu prices and item names reconfirmed.
 - [ ] Real restaurant/food photographs approved.
 - [ ] Customer photos and stories have explicit permission.
@@ -158,4 +183,5 @@ Run these before reporting a UI change complete:
 - [ ] Page metadata is complete and consistent.
 - [ ] No placeholder contact information is mistaken for real information.
 - [ ] GitHub Pages deployment is successful.
+- [ ] Table QR code generated from the final deployed `links.html` URL (or custom domain).
 - [ ] Custom domain connected only after it is purchased.

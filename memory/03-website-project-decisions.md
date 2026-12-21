@@ -1,8 +1,8 @@
 # Website project decisions
 
 **Last consolidated:** 20 December 2026  
-**Updated:** 20 December 2026 (implementation sync with accessibility, fonts, progressive enhancement and metadata).  
-**Sources:** Website planning conversation on 19–20 December 2026; current repository files and documentation inspected 20 December 2026.
+**Updated:** 21 December 2026 (confirmed business details, quick links page, WhatsApp custom dish request).  
+**Sources:** Website planning conversation on 19–20 December 2026; business details and new feature decisions on 21 December 2026; current repository files and documentation inspected 20–21 December 2026.
 
 ## Goal
 
@@ -21,7 +21,8 @@ Create a simple, free or near-zero-cost online presence that Wao Pao can promote
 
 The repository currently contains:
 - `index.html` — homepage, story, featured menu, community introduction and visit details.
-- `menu.html` — full menu and category filters.
+- `menu.html` — full menu and category filters, with a custom dish request callout (top) and repeat link (bottom).
+- `links.html` — quick links page for the table QR code: menu, custom dish request, call, directions and site links.
 - `community.html` — Good Samaritan Board, photo wall introduction and Community Table concept.
 - `photo-wall.html` — photo wall landing page awaiting approved community photographs.
 - `styles.css`, `inner.css`, and `script.js`.
@@ -35,7 +36,15 @@ A review of the repository after the latest site changes confirmed these impleme
 - Accessibility baseline: skip link to `<main id="main" tabindex="-1">`, visible `:focus-visible` outlines, `aria-current`/`aria-pressed`/`aria-expanded`/`aria-controls`, decorative glyphs hidden with `aria-hidden`, `prefers-reduced-motion` support, and `overflow-x: clip` to prevent horizontal page overflow.
 - Contrast-driven tokens: `--muted` is `#655e54`, `--orange` is `#d95f36` (large display/decor only), and `--accent-text` is `#b94a25` for small accent text and links on cream/paper.
 - Progressive enhancement uses an inline `js` class on `<html>`: all menu items and mobile nav links stay visible without JavaScript, while filter tabs are hidden until script runs. The mobile navigation toggle closes on Escape (returning focus), outside click, link click and breakpoint change.
-- All four pages carry unique titles/descriptions plus Open Graph basics (`og:site_name`, `og:title`, `og:description`, `og:type`), `theme-color` and favicon. Canonical URLs, `og:url` and `og:image` remain unset until the custom domain and approved share imagery exist.
+- All five pages carry unique titles/descriptions plus Open Graph basics (`og:site_name`, `og:title`, `og:description`, `og:type`), `theme-color` and favicon. Canonical URLs, `og:url` and `og:image` remain unset until the custom domain and approved share imagery exist.
+
+## Update — 21 December 2026
+
+- The owner confirmed the public business details: phone/WhatsApp +91 80770 22169, address Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand, and opening hours 8 AM – 12 midnight. Opening days and any weekly closure were not specified; do not claim "open daily".
+- Added `links.html`, a mobile-first quick links page intended to be the destination of a QR code on restaurant tables. Primary links: menu, custom dish request on WhatsApp, call and Google Maps directions. Secondary links: story, community, photo wall and Instagram.
+- Added custom dish requests: a green callout band at the top of `menu.html`, a small repeat link at the bottom, and a card on `links.html`, all opening WhatsApp with a prefilled message. This is a static deep link only — no form, backend, payments or online ordering. Copy says staff will let people know what's possible.
+- Added "Links" to the footer of every page and updated visit details on `index.html` with tap-to-call, WhatsApp, Google Maps and current hours.
+- The table QR code itself is not generated or stored yet; generate it from the final deployed URL or custom domain.
 
 ## Technical constraints
 
@@ -51,16 +60,19 @@ These constraints are also recorded in `AGENTS.md`, `docs/OPERATIONS.md` and `do
 
 ## Content and missing details
 
-The user requested placeholders until real details are supplied for:
-- Restaurant address.
-- Phone / WhatsApp number.
-- Opening hours.
+Confirmed by the owner on 21 December 2026:
+- Phone / WhatsApp: +91 80770 22169.
+- Address: Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand.
+- Opening hours: 8 AM – 12 midnight (opening days not specified).
+
+Details still awaiting confirmation or assets:
+- Opening days / weekly closure.
 - Real restaurant and food photographs.
-- Domain.
+- Custom domain.
 
 The Instagram URL supplied by the user is https://www.instagram.com/wowpao_official/.
 
-Never replace these placeholders with guessed business details, stock photos presented as real, invented testimonials or fabricated event information.
+Never replace unconfirmed details with guessed business information, stock photos presented as real, invented testimonials or fabricated event information.
 
 ## Community features requested for the website
 

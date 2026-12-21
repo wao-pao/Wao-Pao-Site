@@ -15,8 +15,12 @@ This roadmap intentionally favours a small, maintainable website. The site shoul
 - [x] Keyboard, focus, skip-link, contrast and reduced-motion accessibility pass.
 - [x] Progressive-enhancement pass for menu filters and mobile navigation.
 - [x] Consistent titles, descriptions and Open Graph basics across pages.
+- [x] Publish confirmed address, phone/WhatsApp and opening hours.
+- [x] Quick links page (`links.html`) for table QR codes.
+- [x] Custom dish requests via a prefilled WhatsApp link on the menu and links pages.
+- [ ] Generate the table QR code once the final deployed URL or custom domain is settled.
 - [ ] Confirm menu names, rates and availability with the restaurant.
-- [ ] Add public address, phone/WhatsApp and opening hours.
+- [ ] Confirm opening days and any weekly or holiday closure.
 - [ ] Add real, approved food and restaurant photography.
 - [ ] Add canonical URLs, `og:url` and a share image once the domain and approved imagery exist.
 - [ ] Verify the GitHub Pages deployment and add a custom domain when purchased.

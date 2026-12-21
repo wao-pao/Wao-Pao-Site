@@ -1,7 +1,8 @@
 # Ordering, hosting and domain exploration
 
 **Last consolidated:** 20 December 2026  
-**Sources:** Website and domain conversation on 19 December 2026; subsequent project scope decisions.
+**Updated:** 21 December 2026 (custom dish WhatsApp requests and table QR links page approved; business details confirmed).  
+**Sources:** Website and domain conversation on 19 December 2026; subsequent project scope decisions; owner answers on 21 December 2026.
 
 ## Online ordering: problem raised
 
@@ -16,6 +17,13 @@ The conversation explored a lightweight approach rather than building an orderin
 - Payment links through providers such as Razorpay or Instamojo were discussed only as a possible later addition.
 
 **Status:** These were recommendations, not a confirmed implementation. The current repository instructions explicitly say not to add online ordering, payments, accounts or a backend without an explicit product decision and an operational owner.
+
+## Update — 21 December 2026
+
+- The owner supplied the public business details: phone/WhatsApp +91 80770 22169, address Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand, and opening hours 8 AM – 12 midnight (opening days not specified).
+- Approved a quick links page (`links.html`) to become the destination of a QR code on restaurant tables, with the menu, custom dish request, call, directions and site links.
+- Approved **custom dish requests** via a prefilled static WhatsApp deep link on the menu page and links page. Staff reply manually to confirm what is possible. This is not full online ordering, payment or a backend; the earlier ordering ideas remain unconfirmed and out of scope until separately decided.
+- The table QR code still needs to be generated after the final deployed URL or custom domain is settled.
 
 ## Hosting
 

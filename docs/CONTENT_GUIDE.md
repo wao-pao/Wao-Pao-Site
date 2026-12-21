@@ -65,6 +65,12 @@ The longer menu story may be used as a source, but should be checked with the br
 - The Thai menu is mentioned in the source material but dishes were not included in the extracted menu. Do not invent Thai dishes.
 - The original menu repeats Cheese Wada Pao at ₹55; the website currently consolidates the duplicate. Confirm whether that duplication was accidental.
 
+### Custom dish requests by WhatsApp
+- Invite a conversation, never guarantee the kitchen can make a dish: “Tell us what you have in mind on WhatsApp and we'll let you know what's possible.”
+- Do not imply online ordering, payment, delivery or instant confirmation. Staff reply manually on WhatsApp.
+- The prefilled message reads: “Hi Wao Pao! I'd like to request a custom dish. Here's what I'm craving: ”
+- Keep the same wording on the menu page callout, the repeat link at the bottom of the menu and the links page.
+
 ## 5. Community language
 
 Wao Pao is a restaurant that values community. It is not an NGO, charity or moral authority.
@@ -118,20 +124,25 @@ Obtain permission before publishing a person's image, name, story or quote. An a
 
 ## 7. Factuality and placeholders
 
-Current unconfirmed details:
-- Restaurant address.
-- Phone / WhatsApp number.
-- Opening hours.
-- Real food and restaurant photographs.
+Confirmed by the owner on 21 December 2026:
+- Phone / WhatsApp: +91 80770 22169
+- Address: Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand
+- Opening hours: 8 AM – 12 midnight
+
+Still unconfirmed:
+- Opening days and any weekly or holiday closure. Do not write "open daily" until confirmed.
+- Real food, restaurant and community photographs.
+- Menu item names, prices and current availability.
 - Custom domain.
 
-Use explicit placeholders in development. Do not leave a live-looking fake phone number, address, opening time, event date, review or testimonial. Once the restaurant supplies a detail, update all places where it appears and remove the placeholder.
+Use explicit placeholders in development for anything still unconfirmed. Do not leave a live-looking fake phone number, address, opening time, event date, review or testimonial. Once the restaurant supplies a detail, update all places where it appears and remove the placeholder.
 
 ## 8. Metadata, links and alt text
 
 - Page titles follow the existing pattern: a descriptive page name plus “— Wao Pao” (for example “The Menu — Wao Pao”, “Our People — Wao Pao”, “Photo Wall — Wao Pao”). The homepage uses “Wao Pao — Good Food. Good People.”
 - Meta descriptions are one plain sentence describing what a visitor will find on that page, using approved facts only. Keep the matching Open Graph copy (`og:title`, `og:description`, `og:site_name`) aligned with the page's approved wording and purpose whenever content changes.
 - Write link and button labels that make sense out of context (“Explore our community”, “Follow along on Instagram”), not “Click here”.
+- On the quick links page (`links.html`), keep primary labels immediate and plain: “See the full menu”, “Request a custom dish”, “Call us”, “Get directions”. Secondary links sit under “More Wao Pao”. The page is written for a visitor scanning a table QR code, so say “at your table” rather than assuming they are browsing from home.
 - Decorative glyphs and arrows inside links or buttons are hidden from assistive technology (`aria-hidden="true"`); the visible text carries the meaning.
 - Meaningful illustrations carry a short, accurate `aria-label` or `alt`; purely decorative artwork is hidden. When real photos are added, describe what is visible without guessing names, relationships or private details.
 - Placeholder copy must read as a placeholder. Never phrase missing details as though they were confirmed facts.
