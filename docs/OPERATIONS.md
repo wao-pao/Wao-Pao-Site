@@ -68,7 +68,7 @@ Confirmed with the restaurant owners on 21 December 2026:
 - Custom domain: not purchased yet.
 
 Where these details appear:
-- `index.html` visit card: address links to a Google Maps search, phone uses `tel:+918077022169`, WhatsApp uses `https://wa.me/918077022169`.
+- `index.html` visit card: address links to the owner-supplied Google Maps place link `https://maps.app.goo.gl/UTke5fBNJmm5o7FE8`, phone uses `tel:+918077022169`, WhatsApp uses `https://wa.me/918077022169`.
 - `links.html`: header hours chip, call card, directions card and footer contact block.
 - `menu.html`: custom dish callout uses `wa.me/918077022169?text=...`.
 - Footer on every page links to `links.html`.
