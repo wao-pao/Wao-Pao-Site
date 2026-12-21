@@ -2,8 +2,9 @@
 
 ## 1. Project overview
 
-- Repository: https://github.com/yadav-prakhar/Wao-Pao-Site
+- Repository: https://github.com/wao-pao/Wao-Pao-Site
 - Hosting target: GitHub Pages, static site from the repository root.
+- Live site: https://wao-pao.github.io/Wao-Pao-Site/
 - Current stack: HTML, CSS and vanilla JavaScript.
 - No build step or backend.
 - Official Instagram: https://www.instagram.com/wowpao_official/
@@ -20,8 +21,13 @@
 | `styles.css` | Shared site styles, colour tokens, self-hosted font declarations and accessibility/focus states |
 | `inner.css` | Interior-page styles and breadcrumb |
 | `script.js` | Menu filtering, mobile navigation interactions and the footer year |
-| `assets/favicon.svg` | Site favicon |
+| `assets/logos/wao-pao-emblem.webp` | Compact bun-and-heart header emblem derived from the Bun logo |
+| `assets/logos/wao-pao-logo-rounded.webp` | Full rounded logo used in footers and on `links.html` |
+| `assets/logos/source/` | Supplied original logo PNGs; the Bun lockup is canonical |
 | `assets/fonts/` | Self-hosted DM Sans and Playfair Display font files and licence texts |
+| `assets/icons/` | Favicon set (`favicon.ico`, 16px and 32px PNGs) and Apple touch icon |
+| `assets/qr/wao-pao-table-qr.png` | Table QR print artwork pointing to `links.html` via a shortlink |
+| `assets/favicon.deprecated.svg` | Retired orange “W” favicon; kept for history and never referenced |
 
 ## 3. Local preview
 
@@ -37,23 +43,24 @@ No install command is required.
 
 ## 4. GitHub Pages deployment
 
-Repository: https://github.com/yadav-prakhar/Wao-Pao-Site
+Repository: https://github.com/wao-pao/Wao-Pao-Site
 
-Expected configuration:
+Configured settings:
 - Source: Deploy from a branch.
 - Branch: `main`.
 - Folder: `/ (root)`.
 - Keep `.nojekyll` at the repository root.
 
-Expected project URL:
-https://yadav-prakhar.github.io/Wao-Pao-Site/
+Live project URL:
+https://wao-pao.github.io/Wao-Pao-Site/
 
 After a commit, allow GitHub Pages to finish its deployment. Verify the live URL and check the Actions/Pages status before reporting that a change is live.
 
 ## 5. Fonts, metadata and link previews
 
 - Fonts are self-hosted WOFF2 files in `assets/fonts/`, loaded by the `@font-face` rules at the top of `styles.css` with `font-display: swap`. Keep the SIL Open Font License files alongside them. Do not add a Google Fonts or CDN request.
-- Each page must keep its own `<title>`, `<meta name="description">`, `<meta name="theme-color" content="#f7f1e7">`, favicon link and Open Graph basics (`og:site_name`, `og:title`, `og:description`, `og:type`).
+- Each page must keep its own `<title>`, `<meta name="description">`, `<meta name="theme-color" content="#f7f1e7">`, favicon links and Open Graph basics (`og:site_name`, `og:title`, `og:description`, `og:type`).
+- Every page links the icon set from `assets/icons/`: `favicon.ico` (`sizes="any"`), `favicon-32x32.png`, `favicon-16x16.png` and `apple-touch-icon.png`. Favicons use the compact emblem tile so they remain legible in a browser tab; the Apple touch icon uses the full Bun logo on cream. The old `assets/favicon.deprecated.svg` must not be referenced.
 - When page content or purpose changes, update the title, meta description and Open Graph copy together so they still describe the page and match approved wording.
 - Canonical URLs, `og:url` and `og:image` are not set yet. Add canonical/`og:url` and a share image only after the custom domain and an approved representative image exist, then verify the tags across every page.
 - The site intentionally makes no third-party requests: no analytics, trackers, external fonts, embeds or CDN scripts. Check the browser network panel stays same-origin apart from links a visitor chooses to follow.
@@ -99,7 +106,8 @@ Do not advertise a dish category (such as Thai) if the current menu does not inc
 
 `links.html` is a static, single-column link hub intended to be the destination of a QR code placed on restaurant tables.
 
-- Generate the QR code only after the final deployed URL (or custom domain) is settled. The QR image is not stored in this repository and its URL cannot change silently once printed.
+- The table QR artwork lives at `assets/qr/wao-pao-table-qr.png`. It encodes `https://qrfy.io/Uc0vozwRpu`, which redirects to the GitHub Pages `links.html` URL. It is a print asset only: the site never loads the QR image or makes a request to `qrfy.io`.
+- Because the QR uses a shortlink, confirm `https://qrfy.io/Uc0vozwRpu` still resolves to `links.html` before each print run. If the final URL changes, update the destination in the QR redirect service rather than editing the image or regenerating the artwork unnecessarily.
 - Keep the page minimal: brand lockup, short welcome, large tap targets, no full site navigation and no third-party requests.
 - Primary links are the menu, custom dish request on WhatsApp, call and directions; secondary links cover our story, community, photo wall and Instagram.
 - The page must remain usable without JavaScript and pass the same focus, contrast and overflow checks as other pages.
@@ -148,7 +156,8 @@ When a domain is purchased:
 4. Keep HTTPS enabled once available.
 5. Verify apex and/or www behaviour, redirects and certificate status.
 6. Update canonical URLs and add `og:url`/`og:image` social metadata once the domain and approved share image exist.
-7. Keep the GitHub Pages URL working as a fallback where possible.
+7. Repoint the `qrfy.io` table QR shortlink to the custom-domain `links.html` URL if needed; keep the existing printed artwork working.
+8. Keep the GitHub Pages URL working as a fallback where possible.
 
 Do not invent DNS records; use the current instructions shown by GitHub Pages and the registrar.
 
@@ -164,7 +173,8 @@ Run these before reporting a UI change complete:
 - [ ] Reduced-motion emulation (`prefers-reduced-motion: reduce`) disables smooth scrolling and transitions.
 - [ ] No horizontal page overflow at 320–375 px, 768 px and desktop widths; the rotated ticker and other decorative artwork stay clipped inside their containers.
 - [ ] JavaScript disabled: content, menu items and mobile nav links remain visible and navigable; filter tabs may be hidden.
-- [ ] No third-party requests in the network panel; fonts load from `assets/fonts/`.
+- [ ] No third-party requests in the network panel; fonts and logo assets load locally from `assets/`.
+- [ ] Brand links keep the accessible name “Wao Pao home” and logo images load without layout shift at 320–375 px, 768 px and desktop.
 - [ ] Quick links page: primary cards and secondary rows are large, tappable targets at 320–375 px, focus outlines remain visible on dark and green cards, and all `wa.me`, `tel:` and map links resolve as intended.
 - [ ] Page title, meta description and Open Graph tags still match the page.
 - [ ] Browser console has no errors.
@@ -182,6 +192,6 @@ Run these before reporting a UI change complete:
 - [ ] Accessibility and quality checks above pass.
 - [ ] Page metadata is complete and consistent.
 - [ ] No placeholder contact information is mistaken for real information.
-- [ ] GitHub Pages deployment is successful.
-- [ ] Table QR code generated from the final deployed `links.html` URL (or custom domain).
+- [x] GitHub Pages deployment verified at https://wao-pao.github.io/Wao-Pao-Site/.
+- [x] Table QR code stored at `assets/qr/wao-pao-table-qr.png`; its shortlink resolves to the deployed `links.html` page.
 - [ ] Custom domain connected only after it is purchased.

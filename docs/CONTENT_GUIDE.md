@@ -144,5 +144,6 @@ Use explicit placeholders in development for anything still unconfirmed. Do not 
 - Write link and button labels that make sense out of context (“Explore our community”, “Follow along on Instagram”), not “Click here”.
 - On the quick links page (`links.html`), keep primary labels immediate and plain: “See the full menu”, “Request a custom dish”, “Call us”, “Get directions”. Secondary links sit under “More Wao Pao”. The page is written for a visitor scanning a table QR code, so say “at your table” rather than assuming they are browsing from home.
 - Decorative glyphs and arrows inside links or buttons are hidden from assistive technology (`aria-hidden="true"`); the visible text carries the meaning.
+- Logo links keep the accessible name “Wao Pao home” and use empty `alt=""` on the image inside, so the brand is not announced twice. If the logo is ever used as a standalone image, give it the alt text “Wao Pao”. Do not repeat the tagline already baked into the lockup in its alt text.
 - Meaningful illustrations carry a short, accurate `aria-label` or `alt`; purely decorative artwork is hidden. When real photos are added, describe what is visible without guessing names, relationships or private details.
 - Placeholder copy must read as a placeholder. Never phrase missing details as though they were confirmed facts.

@@ -1,7 +1,8 @@
 # Brand and positioning
 
 **Last consolidated:** 20 December 2026  
-**Sources:** Wao Pao conversations on 19–20 December 2026; `Community Engagement Strategy.txt`; `Menu Design Direction.txt`; current `docs/DESIGN.md` and `docs/CONTENT_GUIDE.md`.
+**Updated:** 21 December 2026 (official Bun logo confirmed and adopted).  
+**Sources:** Wao Pao conversations on 19–20 December 2026; `Community Engagement Strategy.txt`; `Menu Design Direction.txt`; supplied logo files and confirmation on 21 December 2026; current `docs/DESIGN.md` and `docs/CONTENT_GUIDE.md`.
 
 ## Identity
 
@@ -9,6 +10,10 @@
 - The existing menu artwork and revised menu use the stylised form **WOW PAO**. Preserve the two-word name.
 - The official Instagram handle supplied for the project is [@wowpao_official](https://www.instagram.com/wowpao_official/).
 - The restaurant has expanded beyond street snacks and now serves full meals.
+
+## Logo
+
+Confirmed by the user on 21 December 2026: `Wao Pao Logo - Bun.png` is the actual logo. It is the square Bun lockup with heart-shaped steam, a bun bowl, the “Wao Pao” wordmark and “Good Food. Good People. Good Things Happen Here.” on a cream ground. The canonical source is `assets/logos/source/wao-pao-logo-bun.png`; the rounded version is the supplied app-icon treatment. The line-art “Good Things Happen” variant and compressed duplicate are alternates and are not used on the site. See `docs/DESIGN.md` for placement rules and `assets/logos/` for the optimised web derivatives.
 
 ## Core positioning
 

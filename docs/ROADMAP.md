@@ -18,12 +18,14 @@ This roadmap intentionally favours a small, maintainable website. The site shoul
 - [x] Publish confirmed address, phone/WhatsApp and opening hours.
 - [x] Quick links page (`links.html`) for table QR codes.
 - [x] Custom dish requests via a prefilled WhatsApp link on the menu and links pages.
-- [ ] Generate the table QR code once the final deployed URL or custom domain is settled.
+- [x] Adopt the Bun logo: compact header emblem, full rounded logo in footers and on `links.html`, and the new favicon set.
+- [x] Store the generated table QR code at `assets/qr/wao-pao-table-qr.png` and verify its shortlink resolves to `links.html`.
 - [ ] Confirm menu names, rates and availability with the restaurant.
 - [ ] Confirm opening days and any weekly or holiday closure.
 - [ ] Add real, approved food and restaurant photography.
 - [ ] Add canonical URLs, `og:url` and a share image once the domain and approved imagery exist.
-- [ ] Verify the GitHub Pages deployment and add a custom domain when purchased.
+- [x] Verify the GitHub Pages deployment at `https://wao-pao.github.io/Wao-Pao-Site/`.
+- [ ] Connect a custom domain when purchased.
 
 ## Phase 1 — first 30 days of community activity
 

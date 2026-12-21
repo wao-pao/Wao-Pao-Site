@@ -14,6 +14,17 @@
 
 **Positioning:** A neighbourhood café/restaurant with an honest love of food and a welcoming community spirit. It should feel like a real, independent place—not a polished chain, charity organisation or delivery app.
 
+### Logo
+
+The approved primary logo is the square “Bun” lockup: heart-shaped steam and a bun bowl above the “Wao Pao” wordmark and the line “Good Food. Good People. Good Things Happen Here.” on a warm cream ground. The canonical source file is `assets/logos/source/wao-pao-logo-bun.png`; the supplied rounded-corner version is `assets/logos/source/wao-pao-logo-bun-rounded.png`.
+
+- **Header:** use the compact bun-and-heart emblem cropped from the Bun logo (`assets/logos/wao-pao-emblem.webp`) beside the existing HTML “wao pao” wordmark. The full stacked lockup is too small to read at header height.
+- **Footer:** use the full rounded logo (`assets/logos/wao-pao-logo-rounded.webp`) as a cream tile on the dark footer.
+- **Quick links page (`links.html`):** show the full rounded logo prominently and centred above the headline; the footer pairs the compact emblem with the “Wao Pao” name.
+- **Favicons and touch icons:** use the emblem tile and full-logo files in `assets/icons/`. Keep the retired `assets/favicon.deprecated.svg` unreferenced.
+- Do not stretch, recolour, rotate, add effects to or re-crop the supplied lockups. Use the optimised WebP derivatives on pages and keep the original PNGs untouched in `assets/logos/source/`. The “Good Things Happen” line-art variant and the compressed duplicate are source-only alternates and are not used on the site.
+- If an official standalone emblem or horizontal lockup arrives in SVG or high-resolution transparent PNG, prefer it for the header and favicon at the same sizes.
+
 ## 2. Visual personality
 
 - Warm, human, optimistic and grounded.
@@ -81,6 +92,7 @@ Use the CSS variables rather than introducing near-duplicate colours. Add a toke
 
 ### Navigation
 - Keep top-level navigation short: Our story, The menu, Our people, Find us.
+- The brand link keeps the accessible name “Wao Pao home”; the logo image inside it uses empty `alt=""` text so the name is announced once.
 - “Explore menu” is the primary navigation action.
 - Indicate the current page with `.current` plus `aria-current="page"` where applicable.
 - Every page body starts with a skip link (`Skip to content` → `#main`) and uses `<main id="main" tabindex="-1">`; hide the programmatic focus outline on `main` only.
@@ -154,7 +166,7 @@ Every page carries the same baseline metadata and must keep it in sync when cont
 - `lang="en"`, UTF-8 charset, responsive viewport and `<meta name="theme-color" content="#f7f1e7">`.
 - A unique `<title>` and `<meta name="description">` describing that page's purpose.
 - Open Graph basics: `og:site_name` (“Wao Pao”), `og:title`, `og:description` and `og:type` (“website”). OG copy should match the page's approved wording and meaning.
-- Favicon from `assets/favicon.svg`.
+- Favicon set from `assets/icons/`: link `favicon.ico` (`sizes="any"`), `favicon-32x32.png`, `favicon-16x16.png` and `apple-touch-icon.png` on every page.
 
 Canonical URLs, `og:url` and `og:image` are not set yet. Add them only when the custom domain and approved share imagery exist; do not hard-code a domain assumption. Keep asset paths relative so the site works from the GitHub Pages project path and a future custom domain.
 

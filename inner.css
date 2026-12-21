@@ -22,7 +22,7 @@ body{min-height:100vh}.current{color:var(--accent-text)!important}.inner-hero{pa
 .links-page{background:var(--cream)}
 .links-shell{width:100%;max-width:580px;margin:0 auto;padding:34px 20px 40px}
 .links-head{text-align:center;padding:6px 0 32px}
-.links-head .brand{justify-content:center}
+.links-head .brand{justify-content:center}.links-head .brand-logo{width:132px;height:auto}
 .links-head h1{font-size:clamp(40px,11vw,60px);line-height:1.01;letter-spacing:-.055em;margin:34px 0 16px}
 .links-head h1 em{color:var(--orange);font-weight:500}
 .links-status{display:inline-flex;align-items:center;gap:8px;margin:21px 0 0;padding:9px 16px;border:1px solid var(--line);background:var(--paper);border-radius:50px;font-size:12px;font-weight:700;color:var(--ink)}
@@ -59,8 +59,7 @@ body{min-height:100vh}.current{color:var(--accent-text)!important}.inner-hero{pa
 .link-row:hover strong{color:var(--accent-text)}
 .links-foot{margin-top:34px;padding-top:24px;border-top:1px solid var(--line);text-align:center;font-size:12px;line-height:1.8;color:var(--muted)}
 .links-foot p{margin:0 0 14px}
-.links-foot .links-foot-brand{font:600 22px var(--serif);color:var(--ink);margin-bottom:10px}
-.links-foot-brand span{color:var(--orange);font-size:15px}
+.links-foot .links-foot-brand{display:flex;align-items:center;justify-content:center;gap:8px;font:600 22px var(--serif);color:var(--ink);margin-bottom:10px}.links-foot-emblem{height:28px;width:auto;display:block}
 .links-foot strong{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:3px}
 .links-address{font-style:normal;margin:0 0 14px}
 .links-address a,.links-foot p a{font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#c9bfb0}
@@ -75,7 +74,8 @@ body{min-height:100vh}.current{color:var(--accent-text)!important}.inner-hero{pa
   .custom-dish-button{width:100%;justify-content:space-between;padding:16px 18px;gap:12px}
   .links-shell{padding:26px 16px 34px}
   .links-head{padding-bottom:26px}
-  .links-head h1{margin-top:28px}
+  .links-head .brand-logo{width:116px}
+  .links-head h1{margin-top:26px}
   .link-card{padding:17px 16px;gap:14px;min-height:78px}
   .link-card-title{font-size:21px}
   .link-card-menu .link-card-title{font-size:24px}

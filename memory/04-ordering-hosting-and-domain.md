@@ -1,7 +1,7 @@
 # Ordering, hosting and domain exploration
 
 **Last consolidated:** 20 December 2026  
-**Updated:** 21 December 2026 (custom dish WhatsApp requests and table QR links page approved; business details confirmed).  
+**Updated:** 21 December 2026 (custom dish WhatsApp requests, table QR links page and business details confirmed; repository moved to the `wao-pao` organisation).  
 **Sources:** Website and domain conversation on 19 December 2026; subsequent project scope decisions; owner answers on 21 December 2026.
 
 ## Online ordering: problem raised
@@ -23,13 +23,15 @@ The conversation explored a lightweight approach rather than building an orderin
 - The owner supplied the public business details: phone/WhatsApp +91 80770 22169, address Vidhya Vihar Phase 2, opposite Suvidha Market, Kargi Chowk, Dehradun, Uttarakhand, and opening hours 8 AM – 12 midnight (opening days not specified).
 - Approved a quick links page (`links.html`) to become the destination of a QR code on restaurant tables, with the menu, custom dish request, call, directions and site links.
 - Approved **custom dish requests** via a prefilled static WhatsApp deep link on the menu page and links page. Staff reply manually to confirm what is possible. This is not full online ordering, payment or a backend; the earlier ordering ideas remain unconfirmed and out of scope until separately decided.
-- The table QR code still needs to be generated after the final deployed URL or custom domain is settled.
+- The table QR code artwork is stored at `assets/qr/wao-pao-table-qr.png`. It encodes `https://qrfy.io/Uc0vozwRpu`, which redirects to the live `links.html` page. The site does not load the QR or call the shortlink host.
 
 ## Hosting
 
 The user wanted to start free and preferably use GitHub Pages. Free static hosting was the preferred starting point; no paid hosting purchase was decided.
 
-The repository is set up for GitHub Pages from `main` / root. Verify actual deployment status before claiming the website is live.
+- Repository: https://github.com/wao-pao/Wao-Pao-Site (transferred from `yadav-prakhar` to the `wao-pao` organisation on 21 December 2026).
+- Live site: https://wao-pao.github.io/Wao-Pao-Site/
+- The repository is set to publish from `main` / root via GitHub Pages, and the deployment has been verified live. Re-check the live URL after future pushes before claiming a change is deployed.
 
 ## Domain research
 

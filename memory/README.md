@@ -29,6 +29,6 @@ This folder preserves the durable context behind the Wao Pao website, brand, men
 
 ## Coverage
 
-The memory was assembled from the Wao Pao project conversations dated 19–20 December 2026, the four project source files supplied in the conversation, and the current repository documentation inspected on 20 December 2026. An update on 21 December 2026 records the owner-confirmed business details, the table QR quick links page (`links.html`) and the WhatsApp custom dish request.
+The memory was assembled from the Wao Pao project conversations dated 19–20 December 2026, the four project source files supplied in the conversation, and the current repository documentation inspected on 20 December 2026. Updates on 21 December 2026 record the owner-confirmed business details, the table QR quick links page (`links.html`), the WhatsApp custom dish request, the repository move to the `wao-pao` organisation, and adoption of the Bun logo and new favicons.
 
 It intentionally excludes unrelated personal memories and unrelated projects. It records project-relevant conversation decisions and source facts without copying whole chat transcripts.

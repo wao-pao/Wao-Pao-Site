@@ -32,7 +32,8 @@
 - `Community Engagement Strategy.txt` — detailed strategy and initiative ideas.
 - `Menu Design Direction.txt` — record of the revised eight-page menu deliverables and revised founders' story.
 - `Extract Menu Text.txt` — complete extracted menu transcription, categories, item names, prices and source caveats.
-- `website-repo.txt` — identifies the target repository as https://github.com/yadav-prakhar/Wao-Pao-Site.
+- `website-repo.txt` — identifies the original target repository as https://github.com/yadav-prakhar/Wao-Pao-Site (historical; transferred to https://github.com/wao-pao/Wao-Pao-Site on 21 December 2026).
+- Supplied logo folder (21 December 2026) — the user added `Wao Pao Logo - Bun.png` (confirmed as the actual logo), a rounded app-icon variant, a compressed duplicate, a line-art “Good Things Happen” variant and `Wao Pao QR.png` (table QR artwork). Stored under `assets/logos/source/` and `assets/qr/` with web derivatives in `assets/logos/` and `assets/icons/`.
 
 ### Repository documentation inspected
 
@@ -52,13 +53,18 @@ These repository documents already encode the implementation rules, content safe
 - Opening hours: 8 AM – 12 midnight.
 - Opening days / weekly closure: not specified — do not claim "open daily".
 
+## Resolved on 21 December 2026
+
+- Repository transferred to the `wao-pao` organisation and GitHub Pages deployment verified at https://wao-pao.github.io/Wao-Pao-Site/.
+- The table QR artwork is generated and stored at `assets/qr/wao-pao-table-qr.png`; it encodes `https://qrfy.io/Uc0vozwRpu`, which redirects to the live `links.html` page.
+- The Bun logo was confirmed as the actual logo and adopted across headers, footers, `links.html` and the favicon set; the old favicon is retired as `assets/favicon.deprecated.svg`.
+
 ## Open questions requiring owner confirmation
 
 ### Business details
 - Opening days and any weekly or holiday closure.
 - Whether table bookings or group enquiries should be supported.
 - Actual custom domain, registrar and purchase status.
-- Whether to generate and print the table QR code for GitHub Pages URL now or wait for a custom domain (planned for after the final URL is settled).
 
 ### Menu
 - Confirm all item names, spellings, prices and availability.
@@ -79,7 +85,6 @@ These repository documents already encode the implementation rules, content safe
 - Whether the restaurant wants a QR-linked form; no public upload workflow is currently approved.
 
 ### Website and ordering
-- Verify GitHub Pages deployment status before calling the site live.
 - Decide if/when to buy a domain.
 - Quick links page (`links.html`), the Google Maps search link and prefilled WhatsApp custom dish requests are approved and implemented (21 December 2026).
 - Decide whether full ordering is in scope. WhatsApp prefilled ordering was discussed but not confirmed; only custom dish requests are approved so far.

@@ -17,7 +17,12 @@ A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, C
 - `styles.css` — design tokens, self-hosted font declarations, shared layout, components and accessibility states.
 - `inner.css` — interior-page styles and breadcrumb.
 - `script.js` — menu filtering, mobile navigation behaviour and the footer year.
-- `assets/` — favicon and self-hosted fonts with their licence texts.
+- `assets/` — self-hosted fonts and licences, approved logo files and web derivatives, favicons and the table QR artwork:
+  - `assets/fonts/` — DM Sans and Playfair Display WOFF2 files with their licence texts.
+  - `assets/logos/` — optimised WebP logo derivatives used by the pages, with the supplied original PNGs kept in `assets/logos/source/`.
+  - `assets/icons/` — favicon set (`favicon.ico`, 16px and 32px PNGs) and Apple touch icon.
+  - `assets/qr/wao-pao-table-qr.png` — table QR artwork linking to `links.html`.
+  - `assets/favicon.deprecated.svg` — retired orange “W” favicon, kept for history and no longer referenced.
 - `docs/` — design, content, operations and roadmap guidance.
 - `memory/` — durable project decisions and source notes.
 - `.github/PULL_REQUEST_TEMPLATE.md` — change verification checklist.
@@ -27,7 +32,8 @@ A lightweight, mobile-first static website for Wao Pao. Built with plain HTML, C
 - Static hosting only: no build step, backend, trackers or third-party requests. Fonts are self-hosted from `assets/fonts/`.
 - Every page has a skip link, keyboard-operable navigation and menu filters, visible focus states, semantic headings/landmarks and reduced-motion support.
 - Colours follow the contrast rules in `docs/DESIGN.md`; small accent text uses `--accent-text` rather than `--orange`.
-- Every page has a unique title, meta description, theme colour, favicon and Open Graph basics. Canonical URLs and share images wait for the custom domain and approved imagery.
+- Every page has a unique title, meta description, theme colour, favicon set and Open Graph basics. Canonical URLs and share images wait for the custom domain and approved imagery.
+- The approved primary logo is `assets/logos/source/wao-pao-logo-bun.png` (the “Bun” lockup). Pages load only the optimised WebP derivatives; the header uses the compact bun-and-heart emblem and the footer and quick links page use the full rounded logo.
 - Content and menu items remain visible and usable if JavaScript is disabled; script only adds filtering, the mobile menu toggle and the footer year.
 
 ## Run locally
@@ -44,11 +50,11 @@ No install or build command is required.
 
 ## Hosting
 
-Repository: https://github.com/yadav-prakhar/Wao-Pao-Site
+Repository: https://github.com/wao-pao/Wao-Pao-Site
 
-GitHub Pages should use Deploy from a branch → `main` → `/ (root)`.
+GitHub Pages uses Deploy from a branch → `main` → `/ (root)`.
 
-Expected project URL: https://yadav-prakhar.github.io/Wao-Pao-Site/
+Live site: https://wao-pao.github.io/Wao-Pao-Site/
 
 ## Project memory
 
@@ -81,7 +87,7 @@ Confirmed with the owner on 21 December 2026:
 - Opening days and any weekly closure.
 - Custom domain (can be connected later).
 
-The table QR code is not stored in the repository. Generate it from the final deployed `links.html` URL once the URL or custom domain is settled.
+The table QR artwork is stored at `assets/qr/wao-pao-table-qr.png`. It encodes `https://qrfy.io/Uc0vozwRpu`, which redirects to the live `links.html` page. The site itself never loads the QR image or calls `qrfy.io`; it is a print asset only. Before a print run, confirm the shortlink still resolves to `links.html`, and if the final URL changes, update the destination in the QR service instead of editing the image.
 
 Official Instagram: https://www.instagram.com/wowpao_official/
 
